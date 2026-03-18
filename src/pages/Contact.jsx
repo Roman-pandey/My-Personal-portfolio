@@ -33,16 +33,16 @@ const Contact = () => {
   }
 
   const contactInfo = [
-    { icon: <Mail className="w-5 h-5" />, label: 'Email', value: 'code.niladri@gmail.com', link: 'mailto:code.niladri@gmail.com' },
-    { icon: <Phone className="w-5 h-5" />, label: 'Phone', value: '+916296554939', link: 'tel:+916296554939' },
-    { icon: <MapPin className="w-5 h-5" />, label: 'Location', value: 'Kolkata, West Bengal, India' },
+    { icon: <Mail className="w-5 h-5" />, label: 'Email', value: 'romanpandey836@gmail.com', link: 'mailto:romanpandey836@gmail.com' },
+    { icon: <Phone className="w-5 h-5" />, label: 'Phone', value: '+917521946073', link: 'tel:+917521946073' },
+    { icon: <MapPin className="w-5 h-5" />, label: 'Location', value: 'Phagwara, Punjab, India' },
     { icon: <Clock className="w-5 h-5" />, label: 'Time Zone', value: 'IST (UTC+5:30)' },
   ]
 
   const socialLinks = [
-    { icon: <Github className="w-5 h-5" />, label: 'GitHub', link: 'https://github.com/niladri-1' },
-    { icon: <Linkedin className="w-5 h-5" />, label: 'LinkedIn', link: 'https://linkedin.com/in/niladri1' },
-    { icon: <MessageCircle className="w-5 h-5" />, label: 'WhatsApp', link: 'https://wa.me/+916296554939' },
+    { icon: <Github className="w-5 h-5" />, label: 'GitHub', link: 'https://github.com/Roman-pandey' },
+    { icon: <Linkedin className="w-5 h-5" />, label: 'LinkedIn', link: 'https://www.linkedin.com/in/roman-pandey90/' },
+    { icon: <MessageCircle className="w-5 h-5" />, label: 'WhatsApp', link: 'https://wa.me/+917521946073' },
   ]
 
   return (
@@ -125,7 +125,7 @@ const Contact = () => {
               </div>
             </motion.div>
 
-            <motion.div
+            {/* <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.6 }}
@@ -137,7 +137,7 @@ const Contact = () => {
                 <p>Saturday: 10:00 AM - 2:00 PM (IST)</p>
                 <p>Sunday: Closed</p>
               </div>
-            </motion.div>
+            </motion.div> */}
           </div>
 
           {/* Right Column - Form */}

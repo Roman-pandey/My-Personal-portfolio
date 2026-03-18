@@ -18,44 +18,44 @@ const NotFound = lazy(() => import("./pages/NotFound"));
 // Per-page SEO metadata
 const pageMeta = {
   "/": {
-    title: "Niladri Chatterjee - Full Stack Developer | MERN Stack Expert",
+    title: "Roman Pandey - Data Analyst | Power BI, Python, SQL",
     description:
-      "Niladri Chatterjee — Full Stack Developer specializing in MERN stack, React.js, Node.js, Next.js and TypeScript. Based in Kolkata, India.",
+      "Roman Pandey — Data Analyst specializing in Power BI, Python, SQL, and Data Visualization. Building interactive dashboards and analytics projects.",
   },
   "/about": {
-    title: "About - Niladri Chatterjee | Full Stack Developer",
+    title: "About - Roman Pandey | Data Analyst",
     description:
-      "Learn about Niladri Chatterjee — B.Tech Computer Science graduate, Full Stack Developer with 3+ internships and 10+ projects. Based in Kolkata, India.",
+      "Learn about Roman Pandey — aspiring Data Analyst skilled in Power BI, Python, SQL, and data visualization with real-world analytics projects.",
   },
   "/projects": {
-    title: "Projects - Niladri Chatterjee | Full Stack Developer Portfolio",
+    title: "Projects - Roman Pandey | Data Analytics Portfolio",
     description:
-      "Explore full-stack web projects built by Niladri Chatterjee using React.js, Node.js, MongoDB, Next.js and TypeScript.",
+      "Explore data analytics projects by Roman Pandey including IPL Analysis Dashboard and Air Quality Analysis using Power BI and Python.",
   },
   "/skills": {
-    title: "Skills - Niladri Chatterjee | React, Node.js, MERN Stack",
+    title: "Skills - Roman Pandey | Power BI, Python, SQL",
     description:
-      "Technical skills of Niladri Chatterjee — React.js, Node.js, Express, MongoDB, Next.js, TypeScript, AWS, Docker and more.",
+      "Technical skills of Roman Pandey — Power BI, DAX, Python, SQL, Data Analysis, Data Visualization, and dashboard development.",
   },
   "/experience": {
-    title: "Experience - Niladri Chatterjee | Full Stack Developer",
+    title: "Experience - Roman Pandey | Data Analyst",
     description:
-      "Professional experience of Niladri Chatterjee including 3+ internships in full stack web development.",
+      "Professional experience and projects of Roman Pandey in data analytics, dashboard development, and data visualization.",
   },
   "/education": {
-    title: "Education - Niladri Chatterjee | B.Tech Computer Science",
+    title: "Education - Roman Pandey",
     description:
-      "Educational background of Niladri Chatterjee — B.Tech in Computer Science with 8.48 CGPA.",
+      "Educational background of Roman Pandey in computer science and data analytics.",
   },
   "/certificates": {
-    title: "Certificates - Niladri Chatterjee | Developer Certifications",
+    title: "Certificates - Roman Pandey | Data Analytics",
     description:
-      "Professional certifications and achievements of Niladri Chatterjee in web development and cloud technologies.",
+      "Certifications and achievements of Roman Pandey in data analytics, Power BI, Python, and related technologies.",
   },
   "/contact": {
-    title: "Contact - Niladri Chatterjee | Hire a Full Stack Developer",
+    title: "Contact - Roman Pandey | Data Analyst",
     description:
-      "Get in touch with Niladri Chatterjee for freelance projects, job opportunities or collaborations. Based in Kolkata, India.",
+      "Get in touch with Roman Pandey for data analytics projects, internships, or job opportunities.",
   },
 };
 
@@ -65,9 +65,9 @@ function SEOUpdater() {
 
   useEffect(() => {
     const meta = pageMeta[location.pathname] || {
-      title: "Niladri Chatterjee - Full Stack Developer",
+      title: "Roman Pandey - Data Analyst",
       description:
-        "Portfolio of Niladri Chatterjee — Full Stack Developer specializing in MERN stack and modern web technologies.",
+        "Portfolio of Roman Pandey — Data Analyst specializing in Power BI, Python, SQL, and data visualization.",
     };
 
     document.title = meta.title;

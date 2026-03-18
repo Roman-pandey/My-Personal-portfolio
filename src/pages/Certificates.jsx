@@ -1,73 +1,78 @@
 import { motion } from "framer-motion";
 import { Award, Calendar, ExternalLink } from "lucide-react";
 import { ScrollAnimation } from "@/components/ScrollAnimation";
-import typescriptPdf from "@/assets/files/certificates_pdf/TypeScript.pdf";
-import awsEcsPdf from "@/assets/files/certificates_pdf/aws_ecs.pdf";
-import javascriptPdf from "@/assets/files/certificates_pdf/javascript.pdf";
-import dockerPdf from "@/assets/files/certificates_pdf/docker_fundamentals.pdf";
-import pythonPdf from "@/assets/files/certificates_pdf/python.pdf";
-import cybersecurityPdf from "@/assets/files/certificates_pdf/cybersecurity_virtual_program.pdf";
+import computationalTheoryPdf from "@/assets/files/certificates_pdf/computational_theory.pdf";
+import genAiNoCodePdf from "@/assets/files/certificates_pdf/genai_nocode.pdf";
+import promptEngineeringPdf from "@/assets/files/certificates_pdf/prompt_engineering.pdf";
+import masterGenAiPdf from "@/assets/files/certificates_pdf/master_genai.pdf";
+import javaBasicPdf from "@/assets/files/certificates_pdf/java_basic.pdf";
+import problemSolvingPdf from "@/assets/files/certificates_pdf/problem_solving.pdf";
+import introJavascriptPdf from "@/assets/files/certificates_pdf/Roman pandey javascript.pdf";
 
 const certificates = [
   {
-    title: "Typescript Programming",
-    issuer: "Geekster",
-    date: "22th April 2025",
-    link: typescriptPdf,
-    description:
-      "Covers TypeScript fundamentals, including syntax, types. Includes practical examples and real-world applications.",
-    skills: [
-      "TypeScript",
-      "JavaScript",
-      "Frontend Development",
-      "Backend Development",
-    ],
-  },
-  {
-    title: "AWS ECS Deployment and Management",
-    issuer: "KodeKloud",
-    date: "20th March 2025",
-    link: awsEcsPdf,
-    description:
-      "Covers deploying and managing containers on AWS using ECS, including cluster management, load balancing, auto-scaling, and CI/CD integration.",
-    skills: ["AWS ECS", "Cloud Computing", "DevOps", "CI/CD"],
-  },
-  {
-    title: "JavaScript Programming",
+    title: "Java (Basic)",
     issuer: "HackerRank",
-    date: "18th February 2025",
-    link: javascriptPdf,
+    date: "26 Feb 2026",
+    link: javaBasicPdf,
     description:
-      "Validates JavaScript fundamentals, including syntax, functions, and problem-solving.",
-    skills: ["JavaScript", "ES6", "Asynchronous Programming"],
+      "Demonstrates proficiency in Java fundamentals including syntax, OOP concepts, and problem-solving using Java.",
+    skills: ["Java", "Object-Oriented Programming", "Problem Solving"],
   },
   {
-    title: "Docker Fundamentals",
-    issuer: "KodeKloud",
-    date: "18th February 2025",
-    link: dockerPdf,
-    description:
-      "Teaches containerization, networking, security, and CI/CD with Docker.",
-    skills: ["Docker", "Containerization", "CI/CD"],
-  },
-  {
-    title: "Python Programming",
+    title: "Problem Solving (Basic)",
     issuer: "HackerRank",
-    date: "10 Oct 2023",
-    link: pythonPdf,
+    date: "26 Feb 2026",
+    link: problemSolvingPdf,
     description:
-      "Validates Python basics, including loops, functions, and data structures.",
-    skills: ["Python", "Functions", "Data Structures"],
+      "Validates fundamental problem-solving skills including algorithms, data structures, and logical reasoning.",
+    skills: ["Algorithms", "Data Structures", "Logical Thinking"],
   },
   {
-    title: "Cybersecurity Virtual Program",
-    issuer: "Forage",
-    date: "10 Jul 2023",
-    link: cybersecurityPdf,
-    description:
-      "Focuses on cybersecurity threats, vulnerabilities, and risk mitigation.",
-    skills: ["Cybersecurity", "Threat Mitigation", "Ransomware"],
-  },
+  title: "Computational Theory: Language Principle & Finite Automata",
+  issuer: "Infosys Springboard",
+  date: "19 Aug 2025",
+  link: computationalTheoryPdf,
+  description:
+    "Covers theoretical computer science concepts including formal languages, automata, and computational models.",
+  skills: ["Automata Theory", "Formal Languages", "Computation Theory"],
+},
+{
+  title: "Build Generative AI Apps with No-Code Tools",
+  issuer: "Infosys Springboard",
+  date: "19 Aug 2025",
+  link: genAiNoCodePdf,
+  description:
+    "Learned to build AI applications using no-code platforms and generative AI tools.",
+  skills: ["Generative AI", "No-Code AI Tools", "AI Applications"],
+},
+{
+  title: "ChatGPT-4 Prompt Engineering",
+  issuer: "Infosys Springboard",
+  date: "19 Aug 2025",
+  link: promptEngineeringPdf,
+  description:
+    "Focused on prompt engineering techniques for ChatGPT and other large language models.",
+  skills: ["Prompt Engineering", "ChatGPT", "LLM"],
+},
+{
+  title: "Master Generative AI & AI Tools",
+  issuer: "Udemy",
+  date: "19 Aug 2025",
+  link: masterGenAiPdf,
+  description:
+    "Explored generative AI tools and practical use cases for AI-driven solutions.",
+  skills: ["Generative AI", "AI Tools", "LLM"],
+},
+{
+  title: "Introduction to JavaScript",
+  issuer: "Great Learning Academy",
+  date: "Dec 2023",
+  link: introJavascriptPdf,
+  description:
+    "Learned the fundamentals of JavaScript including variables, functions, and basic programming concepts.",
+  skills: ["JavaScript", "Programming Basics", "Web Development"],
+},
 ];
 
 const Certificates = () => {

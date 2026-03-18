@@ -9,29 +9,46 @@ import hsMarkSheetPdf from '@/assets/files/education_pdf/HS MARK SHEET.pdf'
 const Education = () => {
   const educationData = [
     {
-      school: 'Bengal College of Engineering and Technology',
-      location: 'Durgapur, WB, India',
-      duration: 'July 2020 - June 2024',
-      degree: 'B.Tech (Computer Science and Engineering)',
-      grade: 'CGPA: 8.48 (80%)',
-      image: collegeImg,
-      resultUrl: bTechPdf,
-      coursework: ["Software Development", 'DSA', 'OOPs', 'DBMS', 'AI', 'ML', 'OS', 'Networking'],
-      description:
-        'During my time at BCET, I have built a strong foundation in computer science, focusing on software development, problem-solving, and real-world applications. Engaging in hands-on projects, internships, and coding challenges has helped me enhance my technical and analytical skills.',
-    },
+  school: 'Lovely Professional University',
+  location: 'Phagwara, Punjab, India',
+  duration: '2023 - 2027',
+  degree: 'B.Tech (Computer Science and Engineering)',
+  grade: 'CGPA: 6.86',
+  image: collegeImg,
+  resultUrl: bTechPdf,
+  coursework: [
+    'Python',
+    'Java',
+    'C++',
+    'Data Structures',
+    'Machine Learning',
+    'Data Science',
+    'Database Management Systems',
+    'Operating Systems',
+    'Computer Networks',
+    'Artificial Intelligence'
+  ],
+  description:
+    'Currently pursuing my B.Tech in Computer Science at Lovely Professional University. My academic journey focuses on data science, machine learning, and data analysis, where I work on projects involving Python, data visualization, and exploratory data analysis.'
+},
     {
-      school: 'Birsingha Bhagabati Vidyalaya (H.S)',
-      location: 'Medinipur, WB, India',
-      duration: 'June 2018 - July 2019',
-      degree: 'Higher Secondary (WBSC)',
-      grade: 'Percentage: 79%',
-      image: schoolImg,
-      resultUrl: hsMarkSheetPdf,
-      subjects: ['Physics', 'Chemistry', 'Mathematics', 'Biology', 'Computer Science'],
-      description:
-        'My higher secondary education laid the foundation for my technical journey, strengthening my analytical thinking and problem-solving abilities. The strong emphasis on mathematics and computer science has been instrumental in shaping my passion for software development.',
-    },
+  school: 'Government Inter College',
+  location: 'Hamirpur, Utter Pradesh, India',
+  duration: '2021 - 2023',
+  degree: 'Higher Secondary (12th)',
+  grade: 'Percentage: 75%',
+  image: schoolImg,
+  resultUrl: hsMarkSheetPdf,
+  subjects: [
+    'Hindi',
+    'English',
+    'Physics',
+    'Chemistry',
+    'Mathematics',
+  ],
+  description:
+    'Completed my higher secondary education with a focus on science and mathematics. This phase strengthened my analytical thinking and sparked my interest in computer science and technology.'
+}
   ]
 
   return (
@@ -121,7 +138,7 @@ const Education = () => {
                     </div>
                   )}
 
-                  <motion.a
+                  {/* <motion.a
                     href={edu.resultUrl}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -130,7 +147,7 @@ const Education = () => {
                   >
                     View Result
                     <ExternalLink className="w-4 h-4" />
-                  </motion.a>
+                  </motion.a> */}
                 </div>
               </div>
             </motion.div>

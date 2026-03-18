@@ -1,78 +1,110 @@
-import {
-  Code2,
-  Layout,
-  Server,
-  Database,
-  MessageSquare,
-  Brain,
-  Cloud,
-  Terminal,
-  Wrench,
-  Users,
-} from "lucide-react";
+import databaseIcon from "@/assets/skillsLogo/database.png";
+import toolsIcon from "@/assets/skillsLogo/tools.png";
+import programmingIcon from "@/assets/skillsLogo/programming.png";
+import analysisIcon from "@/assets/skillsLogo/analysis.png";
+import mlIcon from "@/assets/skillsLogo/machinelearning.png";
+import osIcon from "@/assets/skillsLogo/operatingsystem.png";
+import softSkillsIcon from "@/assets/skillsLogo/softskills.png";
 import { ScrollAnimation } from "@/components/ScrollAnimation";
 import {
   JavaScriptLogo,
-  ReactLogo,
-  TypeScriptLogo,
-  NodeLogo,
+  CppLogo,
   MongoDBLogo,
   VSCodeLogo,
   GitLogo,
-  TailwindLogo,
-  NextjsLogo,
   VercelLogo,
   PythonLogo,
-  ReduxLogo,
-  ExpressLogo,
-  BcryptLogo,
-  JWTLogo,
   AWSLogo,
   RenderLogo,
-  PostmanLogo,
-  BashLogo,
   WindowsLogo,
   UbuntuLogo,
   LinuxLogo,
+  JavaLogo,
+  NumpyLogo,
+  PandasLogo,
+  MatplotlibLogo,
+  SeabornLogo,
+  PowerBILogo,
+  MySqlLogo,
+ MacOSLogo,
+ ExcelLogo,
+ ScikitLearnLogo,
+ PyTorchLogo,
+ TensorFlowLogo,
+ JupyterLogo,
+ AnacondaLogo,
+ GitHubLogo,
+ DockerLogo,
+ PostgreSQLLogo,
+ FirebaseLogo,
+ KaggleLogo,
+ ProblemSolvingLogo,
+ DebuggingLogo,
+ TeamworkLogo,
 } from "@/components/TechLogos";
 
 const skills = [
   {
     category: "Programming Languages",
-    icon: <Code2 className="w-6 h-6" />,
+    icon: (
+    <img
+      src={programmingIcon}
+      alt="Programming"
+      className="w-8 h-8 object-contain"
+    />
+  ),
     items: [
-      { name: "JavaScript", icon: <JavaScriptLogo /> },
-      { name: "TypeScript", icon: <TypeScriptLogo /> },
       { name: "Python", icon: <PythonLogo /> },
-      { name: "Bash", icon: <BashLogo /> },
+      { name: "Java", icon: <JavaLogo /> },
+      { name: "C++", icon: <CppLogo /> },
+      { name: "JavaScript", icon: <JavaScriptLogo /> },
     ],
   },
   {
-    category: "Front-End Development",
-    icon: <Layout className="w-6 h-6" />,
+    category: "Data Analysis Libraries",
+    icon: (
+    <img
+      src={analysisIcon}
+      alt="Analysis"
+      className="w-8 h-8 object-contain"
+    />
+  ),
     items: [
-      { name: "React.js", icon: <ReactLogo /> },
-      { name: "Next.js", icon: <NextjsLogo /> },
-      { name: "Tailwind", icon: <TailwindLogo /> },
-      { name: "Redux", icon: <ReduxLogo /> },
+      { name: "NumPy", icon: <NumpyLogo /> },
+      { name: "Pandas", icon: <PandasLogo /> },
+      { name: "Matplotlib", icon: <MatplotlibLogo /> },
+      { name: "Seaborn", icon: <SeabornLogo /> },
     ],
   },
   {
-    category: "Back-End Development",
-    icon: <Server className="w-6 h-6" />,
+    category: "Machine Learning Libraries",
+    icon: (
+    <img
+      src={mlIcon}
+      alt="Machine Learning"
+      className="w-8 h-8 object-contain"
+    />
+  ),
     items: [
-      { name: "Node.js", icon: <NodeLogo /> },
-      { name: "Express", icon: <ExpressLogo /> },
-      { name: "JWT", icon: <JWTLogo /> },
-      { name: "Bcrypt", icon: <BcryptLogo /> },
+      { name: "Scikit-learn", icon: <ScikitLearnLogo /> },
+      { name: "PyTorch", icon: <PyTorchLogo /> },
+      { name: "TensorFlow", icon: <TensorFlowLogo /> },
     ],
   },
   {
     category: "Databases & Cloud Storage",
-    icon: <Database className="w-6 h-6" />,
+    icon: (
+    <img
+      src={databaseIcon}
+      alt="Database"
+      className="w-8 h-8 object-contain"
+    />
+  ),
     items: [
       { name: "MongoDB", icon: <MongoDBLogo /> },
-      { name: "Cloudinary", icon: <Cloud className="w-4 h-4" /> },
+      { name: "MySql", icon: <MySqlLogo /> },
+      { name: "PostgreSQL", icon: <PostgreSQLLogo /> },
+      { name: "Firebase", icon: <FirebaseLogo /> },
       { name: "AWS", icon: <AWSLogo /> },
     ],
   },
@@ -81,39 +113,62 @@ const skills = [
     icon: <GitLogo />,
     items: [
       { name: "Git", icon: <GitLogo /> },
-      { name: "GitHub", icon: <GitLogo /> },
+      { name: "GitHub", icon: <GitHubLogo /> },
+      { name: "Docker", icon: <DockerLogo /> },
       { name: "Vercel", icon: <VercelLogo /> },
       { name: "Render", icon: <RenderLogo /> },
     ],
   },
   {
     category: "Tools & Platforms",
-    icon: <Wrench className="w-6 h-6" />,
+    icon: (
+  <img
+    src={toolsIcon}
+    alt="Tools"
+    className="w-8 h-8 object-contain"
+  />
+),
     items: [
       { name: "VS Code", icon: <VSCodeLogo /> },
-      { name: "Git Desktop", icon: <GitLogo /> },
-      { name: "Compass", icon: <MongoDBLogo /> },
-      { name: "Postman", icon: <PostmanLogo /> },
+      { name: "Jupyter", icon: <JupyterLogo /> },
+      { name: "Anaconda", icon: <AnacondaLogo /> },
+      { name: "Kaggle", icon: <KaggleLogo /> },
+      { name: "Excel", icon: <ExcelLogo className="w-6 h-6" /> },
+      { name: "Power BI", icon: <PowerBILogo /> },
+      
     ],
   },
   {
     category: "Operating Systems",
-    icon: <Terminal className="w-6 h-6" />,
+    icon: (
+    <img
+      src={osIcon}
+      alt="Operating Systems"
+      className="w-8 h-8 object-contain"
+    />
+  ),
     items: [
-      { name: "Windows", icon: <WindowsLogo className="w-4 h-4" /> },
-      { name: "Ubuntu", icon: <UbuntuLogo className="w-4 h-4" /> },
-      { name: "Linux", icon: <LinuxLogo className="w-4 h-4" /> },
+      { name: "Windows", icon: <WindowsLogo className="w-9 h-9" /> },
+      { name: "Ubuntu", icon: <UbuntuLogo className="w-9 h-" /> },
+      { name: "Linux", icon: <LinuxLogo className="w-8 h-8" /> },
+      { name: "MacOS", icon: <MacOSLogo className="w-8 h-8" /> },
     ],
   },
   {
-    category: "Soft Skills",
-    icon: <Brain className="w-6 h-6" />,
-    items: [
-      { name: "Teamwork", icon: <Users className="w-4 h-4" /> },
-      { name: "Communication", icon: <MessageSquare className="w-4 h-4" /> },
-      { name: "Debugging", icon: <Wrench className="w-4 h-4" /> },
-    ],
-  },
+  category: "Soft Skills",
+  icon: (
+    <img
+      src={softSkillsIcon}
+      alt="Soft Skills"
+      className="w-8 h-8 object-contain"
+    />
+  ),
+  items: [
+    { name: "Debugging", icon: <DebuggingLogo /> },
+    { name: "Problem Solving", icon: <ProblemSolvingLogo /> },
+    { name: "Teamwork", icon: <TeamworkLogo /> },
+  ],
+}
 ];
 
 const Skills = () => {

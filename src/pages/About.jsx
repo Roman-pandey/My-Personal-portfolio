@@ -3,35 +3,34 @@ import { Link } from "react-router-dom";
 import { Code2, Briefcase, GraduationCap, Globe } from "lucide-react";
 import { ScrollAnimation } from "@/components/ScrollAnimation";
 import profileImg from "@/assets/profile/profile.jpg";
-import cvPdf from "@/assets/files/cv_pdf/Niladri_Chatterjee(CV).pdf";
+import cvPdf from "@/assets/files/cv_pdf/RomanPandeyCV.pdf";
 
 const About = () => {
   const achievements = [
-    {
-      icon: <Code2 className="w-6 h-6" />,
-      title: "10+ Projects",
-      description: "Completed full-stack web applications",
-    },
-    {
-      icon: <Briefcase className="w-6 h-6" />,
-      title: "3+ Internships",
-      description: "Professional work experience",
-    },
-    {
-      icon: <GraduationCap className="w-6 h-6" />,
-      title: "8.48 CGPA",
-      description: "Academic excellence",
-    },
-  ];
-
-  const interests = [
-    "Web Development",
-    "UI/UX Design",
-    "Cloud Computing",
-    "DevOps",
-    "Open Source",
-    "Artificial Intelligence",
-  ];
+  {
+    icon: <Code2 className="w-6 h-6" />,
+    title: "5+ Data Projects",
+    description: "Completed data analysis and machine learning projects",
+  },
+  {
+    icon: <Briefcase className="w-6 h-6" />,
+    title: "Python & Data Tools",
+    description: "Pandas, NumPy, Matplotlib, Seaborn, Power BI, Excel, Hadoop",
+  },
+  {
+    icon: <GraduationCap className="w-6 h-6" />,
+    title: "CGPA 6.86",
+    description: "B.Tech Computer Science",
+  },
+];
+const interests = [
+  "Data Science",
+  "Machine Learning",
+  "Data Visualization",
+  "Exploratory Data Analysis",
+  "Artificial Intelligence",
+  "Big Data Analytics",
+];
 
   return (
     <div className="min-h-screen pt-20 px-4 max-w-4xl mx-auto pb-20">
@@ -43,11 +42,11 @@ const About = () => {
 
       <div className="grid md:grid-cols-2 gap-8">
         <ScrollAnimation>
-          <div className="aspect-square overflow-hidden rounded-2xl">
+          <div className="overflow-hidden rounded-2xl h-[420px]">
             <img
               src={profileImg}
               alt="Niladri Chatterjee"
-              className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+              className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500"
             />
           </div>
         </ScrollAnimation>
@@ -55,36 +54,28 @@ const About = () => {
         <ScrollAnimation className="space-y-6">
           <div className="space-y-4">
             <p className="text-gray-300 leading-relaxed">
-              Hi! I'm a passionate full-stack developer with expertise in
-              building modern web applications. My journey in tech started
-              during my college years, where I discovered my love for creating
-              innovative solutions through code.
+            Hi! I'm Roman Pandey, a passionate Data Science student with a strong interest in data analysis, machine learning, and solving real-world problems using data. I enjoy transforming raw data into meaningful insights that help in better decision-making.
             </p>
+
             <p className="text-gray-300 leading-relaxed">
-              I completed my B.Tech in Computer Science, maintaining a strong
-              academic record while actively engaging in real-world projects and
-              internships. This blend of theoretical knowledge and practical
-              experience has shaped my approach to problem-solving and software
-              development.
+            I am currently pursuing my B.Tech in Computer Science, where I have developed a solid foundation in programming, statistics, and data analysis. During my academic journey, I have worked on various projects involving Python, data visualization, and exploratory data analysis.
             </p>
+
             <p className="text-gray-300 leading-relaxed">
-              I specialize in React, Node.js, and modern web technologies, with
-              a keen interest in creating performant and user-friendly
-              applications. My experience includes working with various startups
-              and contributing to open-source projects.
+            I specialize in tools and technologies such as Python, Pandas, NumPy, and data visualization libraries like Matplotlib and Seaborn. I am always eager to learn new technologies and apply data-driven approaches to solve complex problems.
             </p>
           </div>
 
-          <ScrollAnimation>
+        <ScrollAnimation>
             <div className="pt-4">
               <h3 className="text-2xl font-semibold mb-4 gradient-text">
                 Quick Facts
               </h3>
               <ul className="list-none space-y-3">
                 {[
-                  "Based in Kolkata, WB, India",
+                  "Based in Phagwara, Punjab, India",
                   "B.Tech in Computer Science",
-                  "CGPA: 8.48",
+                  "CGPA: 6.86",
                 ].map((fact) => (
                   <motion.li
                     key={fact}
