@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import { Code2, Github, Linkedin, Mail, Phone } from 'lucide-react'
 
 const Footer = () => {
@@ -21,16 +20,16 @@ const Footer = () => {
 
   return (
     <footer className="relative mt-24">
-      <div className="absolute inset-0 bg-black/50 backdrop-blur-xl" />
+      <div className="absolute inset-0 bg-gradient-to-t from-gray-900/90 to-black/50 backdrop-blur-xl border-t border-white/10" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 py-12">
           {/* Branding */}
           <div className="space-y-4">
-            <Link to="/" className="flex items-center space-x-3">
-              <Code2 className="w-8 h-8 text-white" aria-hidden="true" />
-              <span className="text-xl font-bold text-white">Roman Pandey</span>
-            </Link>
+            <a href="#" className="flex items-center space-x-3">
+              <Code2 className="w-8 h-8 text-blue-400" aria-hidden="true" />
+              <span className="text-xl font-bold gradient-text">Roman Pandey</span>
+            </a>
             <p className="text-sm text-gray-400">
               Data Scientist & Data Analyst based in Phagwara, Punjab, India.
             </p>
@@ -43,7 +42,7 @@ const Footer = () => {
               <li>
                 <a
                   href="mailto:romanpandey836@gmail.com"
-                  className="text-sm text-gray-400 hover:text-white transition-colors flex items-center gap-2"
+                  className="text-sm text-gray-400 hover:text-blue-400 hover:translate-x-1 transition-all duration-300 flex items-center gap-2 inline-block"
                   aria-label="Email Roman Pandey"
                 >
                   <Mail className="w-4 h-4" aria-hidden="true" />
@@ -53,7 +52,7 @@ const Footer = () => {
               <li>
                 <a
                   href="tel:+917521946073"
-                  className="text-sm text-gray-400 hover:text-white transition-colors flex items-center gap-2"
+                  className="text-sm text-gray-400 hover:text-blue-400 hover:translate-x-1 transition-all duration-300 flex items-center gap-2 inline-block"
                   aria-label="Call Roman Pandey"
                 >
                   <Phone className="w-4 h-4" aria-hidden="true" />
@@ -69,35 +68,35 @@ const Footer = () => {
             <div className="grid grid-cols-3 gap-x-6 gap-y-3">
               <div>
                 {column1.map((link) => (
-                  <Link
+                  <a
                     key={link.path}
-                    to={link.path}
-                    className="block text-sm text-gray-400 hover:text-white transition-colors mb-2"
+                    href={link.path === '/' ? '#' : '#' + link.name.toLowerCase()}
+                    className="block text-sm text-gray-400 hover:text-blue-400 hover:translate-x-1 transition-all duration-300 mb-2"
                   >
                     {link.name}
-                  </Link>
+                  </a>
                 ))}
               </div>
               <div>
                 {column2.map((link) => (
-                  <Link
+                  <a
                     key={link.path}
-                    to={link.path}
-                    className="block text-sm text-gray-400 hover:text-white transition-colors mb-2"
+                    href={link.path === '/' ? '#' : '#' + link.name.toLowerCase()}
+                    className="block text-sm text-gray-400 hover:text-blue-400 hover:translate-x-1 transition-all duration-300 mb-2"
                   >
                     {link.name}
-                  </Link>
+                  </a>
                 ))}
               </div>
               <div>
                 {column3.map((link) => (
-                  <Link
+                  <a
                     key={link.path}
-                    to={link.path}
-                    className="block text-sm text-gray-400 hover:text-white transition-colors mb-2"
+                    href={link.path === '/' ? '#' : '#' + link.name.toLowerCase()}
+                    className="block text-sm text-gray-400 hover:text-blue-400 hover:translate-x-1 transition-all duration-300 mb-2"
                   >
                     {link.name}
-                  </Link>
+                  </a>
                 ))}
               </div>
             </div>
@@ -111,7 +110,7 @@ const Footer = () => {
                 href="https://github.com/Roman-pandey"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-white transition-colors"
+                className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:text-blue-400 hover:bg-white/10 hover:border-blue-500/30 hover:-translate-y-1 transition-all duration-300"
                 aria-label="GitHub profile"
               >
                 <Github className="w-5 h-5" aria-hidden="true" />
@@ -120,14 +119,14 @@ const Footer = () => {
                 href="https://www.linkedin.com/in/roman-pandey90/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-white transition-colors"
+                className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:text-blue-400 hover:bg-white/10 hover:border-blue-500/30 hover:-translate-y-1 transition-all duration-300"
                 aria-label="LinkedIn profile"
               >
                 <Linkedin className="w-5 h-5" aria-hidden="true" />
               </a>
               <a
                 href="mailto:romanpandey836@gmail.com"
-                className="text-gray-400 hover:text-white transition-colors"
+                className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:text-blue-400 hover:bg-white/10 hover:border-blue-500/30 hover:-translate-y-1 transition-all duration-300"
                 aria-label="Email"
               >
                 <Mail className="w-5 h-5" aria-hidden="true" />

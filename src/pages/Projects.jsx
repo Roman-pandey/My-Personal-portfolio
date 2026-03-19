@@ -54,54 +54,56 @@ const projects = [
 const Projects = () => {
   return (
     <div className="min-h-screen pt-20 px-4 max-w-6xl mx-auto pb-20">
-      <ScrollAnimation>
+      <ScrollAnimation direction="down">
         <h2 className="text-4xl font-bold mb-12 gradient-text">
           Featured Projects
         </h2>
       </ScrollAnimation>
 
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {projects.map((project) => (
-          <ScrollAnimation key={project.title}>
-            <div className="bg-gray-800/50 rounded-lg overflow-hidden backdrop-blur-sm h-full flex flex-col">
-              <img
-                src={project.image}
-                alt={project.title}
-                className="w-full h-48 object-cover"
-              />
+        {projects.map((project, index) => (
+          <ScrollAnimation key={project.title} direction={index % 2 === 0 ? 'left' : 'right'}>
+            <div className="group bg-gradient-to-b from-gray-800/60 to-transparent rounded-2xl overflow-hidden backdrop-blur-xl h-full flex flex-col hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.15)] hover:border-blue-500/30 transition-all duration-300 border border-white/5">
+              <div className="relative overflow-hidden border-b border-white/10">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
               <div className="p-6 flex flex-col flex-grow">
-                <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
-                <p className="text-gray-400 mb-4 flex-grow">
+                <h3 className="text-xl font-bold mb-3 gradient-text leading-tight">{project.title}</h3>
+                <p className="text-gray-300 mb-6 flex-grow leading-relaxed">
                   {project.description}
                 </p>
-                <div className="flex flex-wrap gap-2 mb-4">
+                <div className="flex flex-wrap gap-2 mb-6">
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-2 py-1 text-sm bg-purple-500/20 rounded"
+                      className="px-3 py-1 text-xs font-medium bg-white/5 border border-white/10 rounded-full text-gray-300"
                     >
                       {tag}
                     </span>
                   ))}
                 </div>
-                <div className="flex space-x-4">
+                <div className="flex space-x-6 mt-auto">
                   <a
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center space-x-1 text-gray-300 hover:text-white transition-colors"
+                    className="flex items-center space-x-1.5 text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors group/link"
                   >
-                    <Github className="w-4 h-4" />
+                    <Github className="w-4 h-4 group-hover/link:translate-x-1 group-hover/link:-translate-y-1 transition-transform" />
                     <span>Code</span>
                   </a>
                   <a
                     href={project.live}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center space-x-1 text-gray-300 hover:text-white transition-colors"
+                    className="flex items-center space-x-1.5 text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors group/link2"
                   >
-                    <ExternalLink className="w-4 h-4" />
-                    <span>Live</span>
+                    <ExternalLink className="w-4 h-4 group-hover/link2:translate-x-1 group-hover/link2:-translate-y-1 transition-transform" />
+                    <span>Live Demo</span>
                   </a>
                 </div>
               </div>

@@ -31,7 +31,7 @@ const experiences = [
 const Experience = () => {
   return (
     <div className="min-h-screen pt-16 sm:pt-20 px-4 max-w-5xl mx-auto pb-16 sm:pb-20">
-      <ScrollAnimation>
+      <ScrollAnimation direction="down">
         <h2 className="text-3xl sm:text-4xl font-bold mb-8 sm:mb-12 gradient-text flex items-center gap-3">
           <Briefcase className="w-7 h-7 sm:w-8 sm:h-8" />
           Training & Learning Experience
@@ -39,9 +39,9 @@ const Experience = () => {
       </ScrollAnimation>
 
       <div className="space-y-8 sm:space-y-12">
-        {experiences.map((exp) => (
-          <ScrollAnimation key={exp.title}>
-            <div className="group relative bg-gray-800/50 rounded-xl sm:rounded-2xl overflow-hidden backdrop-blur-sm hover:bg-gray-800/70 transition-all border border-white/5">
+        {experiences.map((exp, index) => (
+          <ScrollAnimation key={exp.title} direction={index % 2 === 0 ? 'right' : 'left'}>
+            <div className="group relative bg-gradient-to-b from-gray-800/60 to-transparent rounded-2xl overflow-hidden backdrop-blur-xl hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.15)] hover:border-blue-500/30 transition-all duration-300 border border-white/5">
               <div className="grid grid-cols-1 md:grid-cols-[1fr,300px]">
                 <div className="p-6 sm:p-8">
                   <div className="flex items-center gap-3 mb-4 sm:mb-6">
@@ -49,7 +49,7 @@ const Experience = () => {
                       <Building2 className="w-6 h-6 sm:w-7 sm:h-7" />
                     </div>
                     <div>
-                      <h3 className="text-xl sm:text-2xl font-bold mb-1">
+                      <h3 className="text-xl sm:text-2xl font-bold mb-1 gradient-text">
                         {exp.title}
                       </h3>
                       <p className="text-gray-400 text-base sm:text-lg">

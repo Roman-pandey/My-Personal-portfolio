@@ -67,12 +67,9 @@ const Education = () => {
 
       <div className="space-y-12">
         {educationData.map((edu, index) => (
-          <ScrollAnimation key={edu.school}>
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: index * 0.2 }}
-              className="relative bg-gray-800/50 rounded-xl overflow-hidden backdrop-blur-sm hover:bg-gray-800/70 transition-all"
+          <ScrollAnimation key={edu.school} direction={index % 2 === 0 ? "right" : "left"} delay={index * 0.2}>
+            <div
+              className="group relative bg-gradient-to-b from-gray-800/60 to-transparent rounded-2xl overflow-hidden backdrop-blur-xl hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.15)] hover:border-blue-500/30 transition-all duration-300 border border-white/5"
             >
               <div className="absolute top-0 right-0 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-bl-xl flex items-center gap-2">
                 <Calendar className="w-4 h-4 text-gray-300" />
@@ -81,15 +78,15 @@ const Education = () => {
 
               <div className="grid md:grid-cols-[350px,1fr]">
                 {/* Left Column - Image */}
-                <div className="relative h-96 md:h-full">
+                <div className="relative h-96 md:h-full overflow-hidden border-r border-white/5">
                   <img
                     src={edu.image}
                     alt={edu.school}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end">
                     <div className="p-6">
-                      <h3 className="text-xl font-bold mb-2">{edu.school}</h3>
+                      <h3 className="text-xl font-bold mb-2 gradient-text">{edu.school}</h3>
                       <div className="flex items-center gap-2 text-gray-300 mb-1">
                         <MapPin className="w-4 h-4" />
                         <span>{edu.location}</span>
@@ -118,7 +115,7 @@ const Education = () => {
                     <div className="mb-6">
                       <div className="flex flex-wrap gap-2">
                         {edu.coursework.map((course) => (
-                          <span key={course} className="px-3 py-1 bg-white/10 rounded-full text-sm">
+                          <span key={course} className="px-3 py-1 text-xs font-medium bg-white/5 border border-white/10 rounded-full text-gray-300">
                             {course}
                           </span>
                         ))}
@@ -130,7 +127,7 @@ const Education = () => {
                     <div className="mb-6">
                       <div className="flex flex-wrap gap-2">
                         {edu.subjects.map((subject) => (
-                          <span key={subject} className="px-3 py-1 bg-white/10 rounded-full text-sm">
+                          <span key={subject} className="px-3 py-1 text-xs font-medium bg-white/5 border border-white/10 rounded-full text-gray-300">
                             {subject}
                           </span>
                         ))}
@@ -150,7 +147,7 @@ const Education = () => {
                   </motion.a> */}
                 </div>
               </div>
-            </motion.div>
+            </div>
           </ScrollAnimation>
         ))}
       </div>

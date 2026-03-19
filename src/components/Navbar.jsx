@@ -2,21 +2,20 @@ import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Code2, Menu, X } from 'lucide-react'
-import SearchDialog from './SearchDialog'
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const location = useLocation()
 
   const navLinks = [
-    { path: '/', label: 'Home' },
-    { path: '/about', label: 'About' },
-    { path: '/education', label: 'Education' },
-    { path: '/experience', label: 'Experience' },
-    { path: '/skills', label: 'Skills' },
-    { path: '/projects', label: 'Projects' },
-    { path: '/certificates', label: 'Certificates' },
-    { path: '/contact', label: 'Contact' },
+    { path: '#home', label: 'Home' },
+    { path: '#about', label: 'About' },
+    { path: '#education', label: 'Education' },
+    { path: '#skills', label: 'Skills' },
+    { path: '#experience', label: 'Experience' },
+    { path: '#projects', label: 'Projects' },
+    { path: '#certificates', label: 'Certificates' },
+    { path: '#contact', label: 'Contact' },
   ]
 
   return (
@@ -39,22 +38,19 @@ const Navbar = () => {
 
             {/* Desktop Navigation */}
             <div className="hidden md:flex items-center space-x-6">
-              <SearchDialog />
               {navLinks.map((link) => (
-                <Link
+                <a
                   key={link.path}
-                  to={link.path}
-                  className={`nav-link ${location.pathname === link.path ? 'bg-white/15 backdrop-blur-sm' : ''}`}
-                  aria-current={location.pathname === link.path ? 'page' : undefined}
+                  href={link.path}
+                  className="nav-link"
                 >
                   {link.label}
-                </Link>
+                </a>
               ))}
             </div>
 
             {/* Mobile header right section */}
             <div className="flex md:hidden items-center space-x-2">
-              <SearchDialog />
               <button
                 className="p-2 text-gray-400 hover:text-white transition-colors"
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -81,19 +77,14 @@ const Navbar = () => {
           >
             <div className="px-4 pt-2 pb-3 space-y-1">
               {navLinks.map((link) => (
-                <Link
+                <a
                   key={link.path}
-                  to={link.path}
-                  className={`block px-3 py-2 text-gray-400 hover:text-white transition-colors ${
-                    location.pathname === link.path
-                      ? 'bg-white/10 backdrop-blur-sm text-white'
-                      : ''
-                  }`}
+                  href={link.path}
+                  className="block px-3 py-2 text-gray-400 hover:text-white hover:bg-white/10 backdrop-blur-sm transition-colors"
                   onClick={() => setIsMenuOpen(false)}
-                  aria-current={location.pathname === link.path ? 'page' : undefined}
                 >
                   {link.label}
-                </Link>
+                </a>
               ))}
             </div>
           </motion.div>

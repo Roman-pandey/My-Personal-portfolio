@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import { Code2, Briefcase, GraduationCap, Globe } from "lucide-react";
+import { Code2, Briefcase, GraduationCap, Globe, Star, Trophy } from "lucide-react";
 import { ScrollAnimation } from "@/components/ScrollAnimation";
 import profileImg from "@/assets/profile/profile.jpg";
 import cvPdf from "@/assets/files/cv_pdf/RomanPandeyCV.pdf";
@@ -8,19 +8,19 @@ import cvPdf from "@/assets/files/cv_pdf/RomanPandeyCV.pdf";
 const About = () => {
   const achievements = [
   {
-    icon: <Code2 className="w-6 h-6" />,
-    title: "5+ Data Projects",
-    description: "Completed data analysis and machine learning projects",
+    icon: <Code2 className="w-6 h-6 text-yellow-500" />,
+    title: "LeetCode",
+    description: "Solved 120+ questions in LeetCode enhancing algorithmic knowledge.",
   },
   {
-    icon: <Briefcase className="w-6 h-6" />,
-    title: "Python & Data Tools",
-    description: "Pandas, NumPy, Matplotlib, Seaborn, Power BI, Excel, Hadoop",
+    icon: <Star className="w-6 h-6 text-yellow-500" />,
+    title: "5-Star HackerRank",
+    description: "Earned a 5-star rating in Problem Solving on HackerRank.",
   },
   {
-    icon: <GraduationCap className="w-6 h-6" />,
-    title: "CGPA 6.86",
-    description: "B.Tech Computer Science",
+    icon: <Trophy className="w-6 h-6 text-yellow-500" />,
+    title: "4-Star HackerRank",
+    description: "Achieved a 4-star rating in Java on HackerRank.",
   },
 ];
 const interests = [
@@ -34,15 +34,15 @@ const interests = [
 
   return (
     <div className="min-h-screen pt-20 px-4 max-w-4xl mx-auto pb-20">
-      <ScrollAnimation>
+      <ScrollAnimation direction="down">
         <motion.h2 className="text-4xl font-bold mb-8 gradient-text">
           About Me
         </motion.h2>
       </ScrollAnimation>
 
       <div className="grid md:grid-cols-2 gap-8">
-        <ScrollAnimation>
-          <div className="overflow-hidden rounded-2xl h-[420px]">
+        <ScrollAnimation direction="right">
+          <div className="overflow-hidden rounded-2xl h-[420px] border border-white/10">
             <img
               src={profileImg}
               alt="Niladri Chatterjee"
@@ -51,7 +51,7 @@ const interests = [
           </div>
         </ScrollAnimation>
 
-        <ScrollAnimation className="space-y-6">
+        <ScrollAnimation className="space-y-6" direction="left">
           <div className="space-y-4">
             <p className="text-gray-300 leading-relaxed">
             Hi! I'm Roman Pandey, a passionate Data Science student with a strong interest in data analysis, machine learning, and solving real-world problems using data. I enjoy transforming raw data into meaningful insights that help in better decision-making.
@@ -95,16 +95,16 @@ const interests = [
                 href={cvPdf}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-3 bg-white text-black rounded-full font-medium hover:bg-gray-100 transition-colors"
+                className="group px-6 py-3 bg-white border border-transparent text-black rounded-full font-bold hover:bg-blue-600 hover:text-white hover:shadow-[0_0_25px_rgba(37,99,235,0.5)] transition-all duration-300"
               >
                 Download CV
               </a>
-              <Link
-                to="/skills"
-                className="px-6 py-3 bg-white/10 text-white rounded-full font-medium hover:bg-white/20 transition-colors"
+              <a
+                href="#skills"
+                className="group px-6 py-3 bg-white/5 border border-white/10 text-gray-300 rounded-full font-medium hover:bg-white/10 hover:border-blue-500/30 hover:text-white hover:shadow-[0_0_20px_rgba(59,130,246,0.15)] transition-all duration-300"
               >
                 My Skills
-              </Link>
+              </a>
             </div>
           </ScrollAnimation>
         </ScrollAnimation>
@@ -118,9 +118,9 @@ const interests = [
           <div className="grid md:grid-cols-3 gap-6">
             {achievements.map((achievement) => (
               <ScrollAnimation key={achievement.title}>
-                <div className="bg-white/5 p-6 rounded-xl backdrop-blur-sm">
+                <div className="bg-gradient-to-b from-gray-800/60 to-transparent p-6 rounded-2xl backdrop-blur-xl hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.15)] hover:border-blue-500/30 border border-white/5 transition-all duration-300">
                   <div className="text-white mb-4">{achievement.icon}</div>
-                  <h4 className="text-xl font-semibold mb-2">
+                  <h4 className="text-xl font-bold mb-2">
                     {achievement.title}
                   </h4>
                   <p className="text-gray-400">{achievement.description}</p>

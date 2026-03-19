@@ -174,13 +174,13 @@ const skills = [
 const Skills = () => {
   return (
     <div className="min-h-screen pt-20 px-4 max-w-6xl mx-auto pb-20">
-      <ScrollAnimation>
+      <ScrollAnimation direction="down">
         <h2 className="text-4xl font-bold mb-4 gradient-text">
           Technical Skills
         </h2>
       </ScrollAnimation>
 
-      <ScrollAnimation>
+      <ScrollAnimation direction="left">
         <p className="text-gray-400 mb-12 max-w-2xl">
           A comprehensive overview of my technical expertise and tools I work
           with
@@ -188,25 +188,25 @@ const Skills = () => {
       </ScrollAnimation>
 
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {skills.map((skillGroup) => (
-          <ScrollAnimation key={skillGroup.category}>
-            <div className="bg-gray-800/50 p-6 rounded-lg backdrop-blur-sm hover:bg-gray-800/70 transition-all border border-white/5">
-              <div className="flex items-center space-x-3 mb-6">
-                <div className="p-2 bg-white/10 rounded-lg">
+        {skills.map((skillGroup, index) => (
+          <ScrollAnimation key={skillGroup.category} direction={index % 2 === 0 ? 'right' : 'left'}>
+            <div className="group bg-gradient-to-b from-gray-800/60 to-transparent p-6 rounded-2xl backdrop-blur-xl hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.15)] hover:border-blue-500/30 transition-all duration-300 border border-white/5 h-full flex flex-col">
+              <div className="flex items-center space-x-4 mb-8">
+                <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shadow-inner flex-shrink-0">
                   {skillGroup.icon}
                 </div>
-                <h3 className="text-lg font-semibold">{skillGroup.category}</h3>
+                <h3 className="text-xl font-bold gradient-text">{skillGroup.category}</h3>
               </div>
               <div className="grid grid-cols-2 gap-4">
                 {skillGroup.items.map((skill) => (
                   <div
                     key={skill.name}
-                    className="bg-gray-700/50 px-4 py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-white/10 transition-all group"
+                    className="bg-white/5 border border-white/5 px-4 py-3 rounded-xl flex items-center justify-center sm:justify-start gap-3 hover:bg-white/10 hover:border-blue-500/30 transition-all duration-300 group/skill"
                   >
-                    <div className="text-gray-400 group-hover:text-white transition-colors">
+                    <div className="text-gray-400 group-hover/skill:text-blue-400 transition-colors duration-300 flex-shrink-0">
                       {skill.icon}
                     </div>
-                    <span className="text-gray-400 group-hover:text-white transition-colors text-sm">
+                    <span className="font-medium text-sm text-gray-300 group-hover/skill:text-white transition-colors duration-300 truncate">
                       {skill.name}
                     </span>
                   </div>

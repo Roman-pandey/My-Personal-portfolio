@@ -90,47 +90,45 @@ const Certificates = () => {
         </motion.div>
       </ScrollAnimation>
 
-      <div className="grid md:grid-cols-2 gap-6">
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         {certificates.map((cert, index) => (
-          <ScrollAnimation key={cert.title}>
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: index * 0.1 }}
-              className="bg-gray-800/50 p-6 rounded-lg backdrop-blur-sm hover:bg-gray-800/70 transition-all group border border-white/5"
-            >
-              <h3 className="text-xl font-semibold mb-2">{cert.title}</h3>
-              <div className="text-gray-400 space-y-2">
-                <div className="flex items-center justify-between">
-                  <span className="text-lg">{cert.issuer}</span>
-                  <div className="flex items-center gap-2">
-                    <Calendar className="w-4 h-4" />
-                    <span>{cert.date}</span>
-                  </div>
+          <ScrollAnimation key={cert.title} direction="down" delay={index * 0.1}>
+            <div className="h-full bg-gradient-to-b from-gray-800/60 to-transparent p-6 rounded-2xl backdrop-blur-xl border border-white/10 hover:border-blue-500/30 hover:shadow-[0_0_30px_rgba(59,130,246,0.15)] transition-all duration-300 hover:-translate-y-2 group flex flex-col">
+              <h3 className="text-xl font-bold mb-3 gradient-text leading-tight">{cert.title}</h3>
+              
+              <div className="flex items-center justify-between text-sm text-gray-400 mb-4 pb-4 border-b border-white/5">
+                <span className="font-medium text-gray-300">{cert.issuer}</span>
+                <div className="flex items-center gap-1.5">
+                  <Calendar className="w-4 h-4" />
+                  <span>{cert.date}</span>
                 </div>
-                <p className="text-gray-300 line-clamp-2">{cert.description}</p>
-                <div className="flex flex-wrap gap-2 mt-4">
-                  {cert.skills.map((skill) => (
-                    <span
-                      key={skill}
-                      className="px-2 py-1 text-sm bg-white/10 rounded-full"
-                    >
-                      {skill}
-                    </span>
-                  ))}
-                </div>
-                <motion.a
+              </div>
+              
+              <p className="text-gray-300 line-clamp-3 mb-6 flex-grow">{cert.description}</p>
+              
+              <div className="flex flex-wrap gap-2 mb-6">
+                {cert.skills.map((skill) => (
+                  <span
+                    key={skill}
+                    className="px-3 py-1 text-xs font-medium bg-white/5 border border-white/10 rounded-full text-gray-300"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+              
+              <div className="mt-auto pt-2">
+                <a
                   href={cert.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 mt-4 group-hover:translate-x-2 transition-transform"
-                  whileHover={{ scale: 1.05 }}
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors group/link"
                 >
                   View Certificate
-                  <ExternalLink className="w-4 h-4" />
-                </motion.a>
+                  <ExternalLink className="w-4 h-4 group-hover/link:translate-x-1 group-hover/link:-translate-y-1 transition-transform" />
+                </a>
               </div>
-            </motion.div>
+            </div>
           </ScrollAnimation>
         ))}
       </div>
